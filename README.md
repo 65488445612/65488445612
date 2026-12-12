@@ -15,7 +15,7 @@
       <p> ${\textsf{\color{#FFC9D7}mostly offtab, with my bf and/or friends}}$, either at osc or wandering somewhere</p>
       <p> i usually dont aproach first ${\textsf{\color{#B9E49F}and i may be awkward}}$ but im a yapper once i warm up to ya!</p>
     </details></p>
-   <br><p>   　    　          　 ˚ִִ 𓐇      　         <a href="https://emre.atabook.org/">ata</a>   　      ㆍ˳݂  　  <img src="https://files.catbox.moe/kxwcyv.gif"> </p>
+   <br><p>   　    　          　 <a href="https://emre.atabook.org/">ata</a>  　  <img src="https://files.catbox.moe/kxwcyv.gif"> </p>
       <br>
       </td>
   </tr>
