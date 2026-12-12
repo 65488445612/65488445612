@@ -1,5 +1,5 @@
 <div align="center"> 
-  <table>
+
   <tr>
     <td valign="middle" align="center" width="700" height="800">
   <br><p align="center"><img src="https://komarev.com/ghpvc/?username=devimccallion&base=20000&label=leaves&base=0&color=B9E49F&style=plastic">
@@ -18,5 +18,4 @@
       <br>
       </td>
   </tr>
-  </table>
 </div> 
